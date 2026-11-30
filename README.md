@@ -848,4 +848,22 @@ hij werkt alleen op de site zelf
 test met nieuwe organization
 
 </details>
+
+<details>
+<summary>30-11-2026 12:47:53 (UTC+01:00) | Run | AntoineDLJ | 1 gewijzigde bestanden (+2/−1)</summary>
+
+- **Uitgevoerd door:** AntoineDLJ
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [5e2098478b838ab4ee9d551eaf44acf57b696d2f](https://github.com/AntoineDLJ/html_speedrun/commit/5e2098478b838ab4ee9d551eaf44acf57b696d2f)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 2 | 1 |
+
+**Verwachting voor Run**
+
+extra link
+
+</details>
 <!-- arhc-weblab:log:end -->
