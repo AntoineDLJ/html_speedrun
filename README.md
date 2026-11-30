@@ -830,4 +830,22 @@ andere regels?
 hij werkt alleen op de site zelf
 
 </details>
+
+<details>
+<summary>30-11-2026 12:45:41 (UTC+01:00) | Run | AntoineDLJ | 1 gewijzigde bestanden (+22/−12)</summary>
+
+- **Uitgevoerd door:** AntoineDLJ
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [131c0c84b96dd9bcf27ab0ec9b8585c8cc2ee0e6](https://github.com/AntoineDLJ/html_speedrun/commit/131c0c84b96dd9bcf27ab0ec9b8585c8cc2ee0e6)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 22 | 12 |
+
+**Verwachting voor Run**
+
+test met nieuwe organization
+
+</details>
 <!-- arhc-weblab:log:end -->
