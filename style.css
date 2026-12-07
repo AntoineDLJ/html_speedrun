@@ -9,4 +9,5 @@ h2 {color: rgb(230,150,30)}
   width: 1000px;
   height: 10000px;
   background-color: #3b82f6;
+  place-items: center;
 }
